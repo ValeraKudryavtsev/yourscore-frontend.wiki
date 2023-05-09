@@ -1,1 +1,9 @@
-* 
+* [Главная](https://github.com/ValeraKudryavtsev/yourscore-frontend/wiki)
+* [Матчи](https://github.com/ValeraKudryavtsev/yourscore-frontend/wiki/Матчи)
+* [Лиги](https://github.com/ValeraKudryavtsev/yourscore-frontend/wiki/Лиги)
+* [Бомбардиры](https://github.com/ValeraKudryavtsev/yourscore-frontend/wiki/Бомбардиры)
+* [Компания](https://github.com/ValeraKudryavtsev/yourscore-frontend/wiki/Компания)
+* [Авторизация](https://github.com/ValeraKudryavtsev/yourscore-frontend/wiki/Авторизация)
+* [Регистрация](https://github.com/ValeraKudryavtsev/yourscore-frontend/wiki/Регистрация)
+* [Профиль](https://github.com/ValeraKudryavtsev/yourscore-frontend/wiki/Профиль)
+* [Избранное](https://github.com/ValeraKudryavtsev/yourscore-frontend/wiki/Избранное)
